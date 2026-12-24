@@ -1,4 +1,4 @@
-# Intro to Simulink: Codes
+# Intro to Simulink
 
 MATLAB scripts and Simulink models for the Intro to Simulink video course.
 
